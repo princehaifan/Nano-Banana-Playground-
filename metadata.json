@@ -1,0 +1,5 @@
+{
+  "name": "Nano Banana Playground",
+  "description": "An AI-powered application that enables users to easily transform, edit, and generate images using natural language prompts, leveraging the Gemini API for professional-grade visual editing.",
+  "requestFramePermissions": []
+}
